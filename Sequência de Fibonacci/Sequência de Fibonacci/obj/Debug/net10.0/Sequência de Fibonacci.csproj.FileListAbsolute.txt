@@ -1,0 +1,14 @@
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\bin\Debug\net10.0\Sequência de Fibonacci.exe
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\bin\Debug\net10.0\Sequência de Fibonacci.deps.json
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\bin\Debug\net10.0\Sequência de Fibonacci.runtimeconfig.json
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\bin\Debug\net10.0\Sequência de Fibonacci.dll
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\bin\Debug\net10.0\Sequência de Fibonacci.pdb
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\Sequência de Fibonacci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\Sequência de Fibonacci.AssemblyInfoInputs.cache
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\Sequência de Fibonacci.AssemblyInfo.cs
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\Sequência de Fibonacci.csproj.CoreCompileInputs.cache
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\Sequência de Fibonacci.dll
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\refint\Sequência de Fibonacci.dll
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\Sequência de Fibonacci.pdb
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\Sequência de Fibonacci.genruntimeconfig.cache
+C:\Users\dev\Desktop\DEV\Sequência de Fibonacci\Sequência de Fibonacci\obj\Debug\net10.0\ref\Sequência de Fibonacci.dll

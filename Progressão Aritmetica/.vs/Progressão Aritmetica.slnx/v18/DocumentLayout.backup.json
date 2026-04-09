@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dev\\Desktop\\DEV\\Progress\u00E3o Aritmetica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2450030B-3975-4603-AF8A-42A270E26E77}|Progress\u00E3o aritmetica\\Progress\u00E3o aritmetica.csproj|c:\\users\\dev\\desktop\\dev\\progress\u00E3o aritmetica\\progress\u00E3o aritmetica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2450030B-3975-4603-AF8A-42A270E26E77}|Progress\u00E3o aritmetica\\Progress\u00E3o aritmetica.csproj|solutionrelative:progress\u00E3o aritmetica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\DEV\\Progress\u00E3o Aritmetica\\Progress\u00E3o Aritmetica\\Program.cs",
+              "RelativeDocumentMoniker": "Progress\u00E3o Aritmetica\\Program.cs",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\DEV\\Progress\u00E3o Aritmetica\\Progress\u00E3o Aritmetica\\Program.cs*",
+              "RelativeToolTip": "Progress\u00E3o Aritmetica\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:34:21.223Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

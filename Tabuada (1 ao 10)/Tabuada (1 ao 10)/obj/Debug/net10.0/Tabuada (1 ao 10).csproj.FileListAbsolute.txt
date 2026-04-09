@@ -1,0 +1,14 @@
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\bin\Debug\net10.0\Tabuada (1 ao 10).exe
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\bin\Debug\net10.0\Tabuada (1 ao 10).deps.json
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\bin\Debug\net10.0\Tabuada (1 ao 10).runtimeconfig.json
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\bin\Debug\net10.0\Tabuada (1 ao 10).dll
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\bin\Debug\net10.0\Tabuada (1 ao 10).pdb
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\Tabuada (1 ao 10).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\Tabuada (1 ao 10).AssemblyInfoInputs.cache
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\Tabuada (1 ao 10).AssemblyInfo.cs
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\Tabuada (1 ao 10).csproj.CoreCompileInputs.cache
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\Tabuada (1 ao 10).dll
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\refint\Tabuada (1 ao 10).dll
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\Tabuada (1 ao 10).pdb
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\Tabuada (1 ao 10).genruntimeconfig.cache
+C:\Users\dev\Desktop\DEV\Tabuada (1 ao 10)\Tabuada (1 ao 10)\obj\Debug\net10.0\ref\Tabuada (1 ao 10).dll

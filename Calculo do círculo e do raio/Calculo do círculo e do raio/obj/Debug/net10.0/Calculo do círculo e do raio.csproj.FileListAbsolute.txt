@@ -1,0 +1,14 @@
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\bin\Debug\net10.0\Calculo do círculo e do raio.exe
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\bin\Debug\net10.0\Calculo do círculo e do raio.deps.json
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\bin\Debug\net10.0\Calculo do círculo e do raio.runtimeconfig.json
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\bin\Debug\net10.0\Calculo do círculo e do raio.dll
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\bin\Debug\net10.0\Calculo do círculo e do raio.pdb
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\Calculo do círculo e do raio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\Calculo do círculo e do raio.AssemblyInfoInputs.cache
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\Calculo do círculo e do raio.AssemblyInfo.cs
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\Calculo do círculo e do raio.csproj.CoreCompileInputs.cache
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\Calculo do círculo e do raio.dll
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\refint\Calculo do círculo e do raio.dll
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\Calculo do círculo e do raio.pdb
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\Calculo do círculo e do raio.genruntimeconfig.cache
+C:\Users\dev\Desktop\DEV\Calculo do círculo e do raio\Calculo do círculo e do raio\obj\Debug\net10.0\ref\Calculo do círculo e do raio.dll

@@ -1,0 +1,14 @@
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\bin\Debug\net10.0\Conversor de temperaturas.exe
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\bin\Debug\net10.0\Conversor de temperaturas.deps.json
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\bin\Debug\net10.0\Conversor de temperaturas.runtimeconfig.json
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\bin\Debug\net10.0\Conversor de temperaturas.dll
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\bin\Debug\net10.0\Conversor de temperaturas.pdb
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\Conversor de temperaturas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\Conversor de temperaturas.AssemblyInfoInputs.cache
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\Conversor de temperaturas.AssemblyInfo.cs
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\Conversor de temperaturas.csproj.CoreCompileInputs.cache
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\Conversor de temperaturas.dll
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\refint\Conversor de temperaturas.dll
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\Conversor de temperaturas.pdb
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\Conversor de temperaturas.genruntimeconfig.cache
+C:\Users\dev\Desktop\DEV\Conversor de temperaturas\Conversor de temperaturas\obj\Debug\net10.0\ref\Conversor de temperaturas.dll

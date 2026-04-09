@@ -1,0 +1,14 @@
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\bin\Debug\net10.0\Calculadora de Peso (IMC).exe
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\bin\Debug\net10.0\Calculadora de Peso (IMC).deps.json
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\bin\Debug\net10.0\Calculadora de Peso (IMC).runtimeconfig.json
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\bin\Debug\net10.0\Calculadora de Peso (IMC).dll
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\bin\Debug\net10.0\Calculadora de Peso (IMC).pdb
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\Calculadora de Peso (IMC).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\Calculadora de Peso (IMC).AssemblyInfoInputs.cache
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\Calculadora de Peso (IMC).AssemblyInfo.cs
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\Calculadora de Peso (IMC).csproj.CoreCompileInputs.cache
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\Calculadora de Peso (IMC).dll
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\refint\Calculadora de Peso (IMC).dll
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\Calculadora de Peso (IMC).pdb
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\Calculadora de Peso (IMC).genruntimeconfig.cache
+C:\Users\dev\Desktop\DEV\Calculadora de Peso (IMC)\Calculadora de Peso (IMC)\obj\Debug\net10.0\ref\Calculadora de Peso (IMC).dll

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dev\\Desktop\\DEV\\Conversor de temperaturas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58E2C93D-C24D-470D-948E-DFD55A289DB2}|Conversor de temperaturas\\Conversor de temperaturas.csproj|c:\\users\\dev\\desktop\\dev\\conversor de temperaturas\\conversor de temperaturas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58E2C93D-C24D-470D-948E-DFD55A289DB2}|Conversor de temperaturas\\Conversor de temperaturas.csproj|solutionrelative:conversor de temperaturas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\Desktop\\DEV\\Conversor de temperaturas\\Conversor de temperaturas\\Program.cs",
+              "RelativeDocumentMoniker": "Conversor de temperaturas\\Program.cs",
+              "ToolTip": "C:\\Users\\dev\\Desktop\\DEV\\Conversor de temperaturas\\Conversor de temperaturas\\Program.cs*",
+              "RelativeToolTip": "Conversor de temperaturas\\Program.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:04:11.76Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
